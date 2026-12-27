@@ -1,5 +1,7 @@
 # Evaluation protocol – draft
 
+The original question is preserved. For C use only the [4.0 pair](https://github.com/LarsOFinke/VERITAS/tree/a66eac1c099a9cee1fa07d115e8b4fd4a2a86b34/framework). TC-012 is outside this pilot.
+
 ## Research question
 Does v4.0 improve quality over baseline and a short critical instruction without disproportionate effort?
 

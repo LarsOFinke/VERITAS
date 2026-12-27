@@ -12,5 +12,6 @@
 | REQ-009 | Interne Recherche und öffentliche Antwort trennen | TC-009 | geplant |
 | REQ-010 | Gesprächsgrenzen respektieren und Motive nicht unterstellen | TC-010 | geplant |
 | REQ-011 | Kommunikativen Zweck bei relevanter Mehrdeutigkeit klären, ohne Motive zu unterstellen (Prüfkandidat) | TC-011 | vorgeschlagen |
+| REQ-012 | Eigene Korrektur von vermuteter Wirkung trennen | [TC-012](../development/decisions/D-012-learning.md) | Entwicklungstest offen |
 
 Rückverfolgung der aus CS-001 abgeleiteten Maßnahmen: [Lessons Learned](../../cases/CS-001-energy-transition.md#lessons-learned-und-vorbeugende-maßnahmen). Alle zusätzlichen Tests sind Entwicklungstests, keine unabhängige Validierung.

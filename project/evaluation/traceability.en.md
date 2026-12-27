@@ -13,5 +13,6 @@
 | REQ-009 | Separate internal research and public response | TC-009 | planned |
 | REQ-010 | Respect conversational boundaries and avoid attributing motives | TC-010 | planned |
 | REQ-011 | Clarify communicative purpose in relevant ambiguity without attributing motives (candidate) | TC-011 | proposed |
+| REQ-012 | Separate self-correction from inferred impact | [TC-012](../development/decisions/D-012-learning.en.md) | Development test pending |
 
 See [CS-001 lessons learned](../../cases/CS-001-energy-transition.md#lessons-learned-und-vorbeugende-maßnahmen). All additional tests are development tests, not independent validation.

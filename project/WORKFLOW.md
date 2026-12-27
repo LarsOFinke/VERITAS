@@ -1,6 +1,6 @@
 # Wissenschaftliche Arbeitsweise / Research and development workflow
 
-**Stand:** 2026-12-24 · **Status:** Entwurf zur menschlichen Freigabe · **Framework-Referenz:** v4.0
+**Stand:** 2026-12-27 · **Status:** Entwurf zur menschlichen Freigabe · **Framework-Referenz:** v4.1
 
 > Das Ziel im Blick behalten, ohne die Zwischenschritte zu übersehen. Erkenntnisse statt Munition.
 
@@ -60,7 +60,7 @@ Die eigene Kooperation ist ein möglicher Untersuchungsgegenstand, kein Beweis f
 
 ## 8. Versionierung und Freigabe
 
-- Framework-Version, Dokumentationsrevision und empirischer Reifegrad getrennt führen. Dieses Dokumentationspaket ändert v4.0 nicht.
+- Framework-Version, Dokumentationsrevision und empirischer Reifegrad getrennt führen. D-012 dokumentiert den Übergang von v4.0 zum Entwurf v4.1.
 - Arbeitsänderungen in Branches oder nachvollziehbaren Diffs; aussagekräftige Commits mit Entscheidungs-/Test-ID bei substanziellen Änderungen. Keine nachträgliche Umschreibung veröffentlichter Studienreferenzen.
 - Vor Release: Dokumentlinks, Konsistenz, Tests, offene Risiken, Rechte/Lizenz, Offenlegung und Changelog prüfen. Keine bestandenen Tests behaupten, die nicht durchgeführt wurden.
 - Unveränderliche Referenzstände mit Commit/Tag und Prüfsummen sichern; DOI-Archivierung nach Rechteklärung erwägen. Git allein ist kein vollständiges Forschungsdatenarchiv.

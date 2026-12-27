@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased – documentation draft
+## Unreleased – v4.1 draft
+
+- [D-012](project/development/decisions/D-012-learning.en.md) · Learning steps, checking assumptions about others, dialogue exercise and separate development test TC-012. Replace both AI files for your language.
 
 - [D-011](project/development/decisions/D-011-profile.md) · Developer profile, AI use and personal responsibility
 - [D-010](project/development/decisions/D-010-pilot.en.md) · Literature, worked example and pilot tasks
@@ -13,7 +15,7 @@
 - VERITAS name, English operational translation draft, updated English entry and language status; D-003 records pending equivalence review.
 - Added roadmap, scientific workflow, decision log and research templates.
 - Added CS-002, D-002 and candidate H05/REQ-011/TC-011; no effectiveness test.
-- No change to operational v4.0; human approval and commit pending.
+
 
 ## 4.0 – 2026-12-24
 - Consolidated internal development stages as successor to official v3.0.

@@ -81,3 +81,5 @@ This guide supplements the document **“Shared Research Methodology & Guardrail
 ---
 
 [← Review before relying on an answer](05-checklist.en.md)  ·  [Cases →](../cases/README.en.md)
+
+[Next · Try the dialogue exercise →](07-learning.en.md)

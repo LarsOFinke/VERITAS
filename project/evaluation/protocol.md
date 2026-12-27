@@ -1,5 +1,7 @@
 # Evaluationsprotokoll – Entwurf
 
+Die ursprüngliche Fragestellung bleibt erhalten. Verwende für C ausschließlich das [Dateipaar 4.0](https://github.com/LarsOFinke/VERITAS/tree/a66eac1c099a9cee1fa07d115e8b4fd4a2a86b34/framework). TC-012 gehört nicht zu diesem Pilotversuch.
+
 ## Fragestellung
 Verbessert Version 4.0 gegenüber Baseline und kurzer kritischer Anweisung die Qualität, ohne unverhältnismäßigen Aufwand?
 

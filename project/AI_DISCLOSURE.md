@@ -46,3 +46,5 @@ Am 27.12.2026 hat die KI auf Wunsch des Projektverantwortlichen die Navigation u
 27.12.2026 · D-010 · Auf menschlichen Auftrag hat die KI drei Publikationen auszugsweise geprüft, Unterrichtsbeispiele konstruiert sowie Pilotaufgaben und Bewertungskriterien ausgearbeitet. Die Zahlen der Übungen sind fiktiv. Keine Pilotläufe oder unabhängige Zweitprüfung.
 
 27.12.2026 · D-011 · Codex hat die Profiltexte auf Grundlage der Angaben des Entwicklers entworfen. Die Beispiele sind redaktionell formuliert. Persönliche Freigabe steht aus.
+
+2026-12-27 · [D-012](development/decisions/D-012-learning.md) · Der Projektinitiator schlug den Leitgedanken und die Überarbeitung vor. Codex erstellte die zweisprachigen Änderungen und das fiktive Rechenbeispiel. Menschliche Prüfung und unabhängiger Sprachvergleich stehen aus.

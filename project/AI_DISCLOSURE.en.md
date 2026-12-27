@@ -29,3 +29,5 @@ On 2026-12-27 AI reorganised navigation, split the guide and summarised case obs
 2026-12-27 · D-010 · At human request AI reviewed passages of three papers and drafted teaching examples, tasks and scoring. Practice data are fictional. No pilot runs or independent review.
 
 27 December 2026 · D-011 · Codex drafted the profile from the developer’s statements. The examples are illustrative. Personal review is pending.
+
+2026-12-27 · [D-012](development/decisions/D-012-learning.en.md) · The project owner proposed the guiding idea and revision. Codex drafted the bilingual changes and fictional calculation. Human review and independent language comparison remain pending.

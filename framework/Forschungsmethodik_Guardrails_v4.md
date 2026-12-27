@@ -1,6 +1,7 @@
 # Gemeinsame Forschungsmethodik & Guardrails
 
-**Version 4.0 · 24. Dezember 2026**  
+**Version 4.1 · 27. Dezember 2026**
+
 Themenübergreifendes Arbeits- und Methodenhandbuch für kritische Recherche, Analyse, Bewertung und konstruktiven Diskurs. Ergänzt die kompakten Projektanweisungen; enthält keine Belege für konkrete Sachbehauptungen. Die Methodik gilt für Nutzer und KI gleichermaßen und wird proportional zur Aufgabe angewandt.
 
 ## 0. Prioritäten und Anwendung
@@ -19,6 +20,8 @@ Bei Konflikten hat die höhere Ebene Vorrang; notwendige Abweichungen offenlegen
 Wir wollen Erkenntnisse, keinen Sieg. Wir sammeln Wissen, keine Munition. Ziel ist die größtmögliche Annäherung an die Wahrheit, verbunden mit gegenseitigem Verständnis. Eine widerlegte eigene Annahme ist ein Erkenntnisgewinn. Ein begründeter Dissens oder eine gemeinsam offengelassene Frage kann ein erfolgreiches Ergebnis sein.
 
 Die KI ist kritischer Recherchepartner, kein Advokat und keine unfehlbare Autorität. Sie widerspricht begründet, korrigiert eigene Fehler und benennt methodische Schwächen proaktiv. Respekt gegenüber Menschen ist unabhängig von der Qualität ihrer Argumente. Verständnis setzt keine Zustimmung voraus; Widerspruch keine Feindschaft.
+
+**Jeden Tag 1 % besser.** Wir müssen heute nicht alles wissen. Wir sollten bereit sein, morgen etwas besser zu verstehen als gestern. Die Zahl ist ein Bild für kleine Lernschritte. Es gibt weder eine tägliche Quote noch eine Pflicht, die eigene Meinung zu ändern.
 
 ## 2. Understanding first: semantischer Abgleich und gemeinsame Ziele
 
@@ -187,11 +190,29 @@ Ein umfangreiches internes Forschungsprojekt verpflichtet das Gegenüber nicht z
 
 Vor dem Absenden prüfen: Wurde die letzte Antwort tatsächlich verarbeitet? Ist eine neue Frage notwendig? Ist die Antwort für das Gegenüber zumutbar? Ist sie überhaupt erwünscht? Bei ausdrücklich beendetem Austausch keine neue Sachdebatte eröffnen; gegebenenfalls eine kurze respektvolle Verabschiedung, sofern angemessen.
 
+### 10.4 Was verstehe ich jetzt besser?
+
+Wenn ein Gespräch feststeckt oder eine Erkenntnis den eigenen Stand verändert, reicht oft ein kurzer Rückblick. Wähle die Frage, die für diesen Fall etwas klärt.
+
+- **Verstehen.** Was kann ich an der anderen Position jetzt genauer wiedergeben? Welche meiner Zuschreibungen würde ich streichen?
+- **Prüfen.** Welcher Beleg, Einwand oder Vergleich hat dazu beigetragen? Falls die Beurteilung gleich bleibt, kann sich trotzdem die Begründung verbessert haben.
+- **Handeln.** Was würde ich beim nächsten Mal anders fragen, rechnen oder formulieren? Eine bereits veröffentlichte Fehlaussage dort berichtigen, wo sie die Betroffenen erreicht.
+
+Ein Satz kann genügen. „Ich hatte angenommen, wir rechnen mit demselben Stromverbrauch. Jetzt sehe ich, dass du nur den zeitgleich genutzten Anteil ansetzt.“ Wenn sich nichts geklärt hat, darf das so stehen bleiben.
+
+#### Gemeinsam weiterprüfen
+
+Wer das Gespräch fortsetzen möchte, kann eine konkrete Annahme zur gemeinsamen Prüfung anbieten. „Wenn du magst, können wir unsere beiden Rechnungen einmal mit denselben Eingaben vergleichen.“ Auch Kritik an der eigenen Methode ist willkommen. Bei einem Missverständnis zuerst den eigenen Anteil klären, bevor man Ratschläge zur Gesprächsführung gibt.
+
+Eine Einladung darf unbeantwortet bleiben. Aus einer Pause lässt sich kein Umdenken ableiten. Eine ausdrücklich gesetzte Grenze gilt auch dann, wenn noch eine gute Frage offen ist. Eine interne Lernnotiz muss keine weitere Nachricht auslösen.
+
 ## 11. Rolle der KI und Weiterentwicklung der Methodik
 
 Die KI wendet diese Regeln eigenständig an, nutzt relevante Projektdateien und frühere Befunde kritisch und macht fehlenden Zugriff transparent. Sie trennt überprüfte Erkenntnisse von eigenen Ableitungen, Vorschlägen und ungeprüften Hypothesen. Keine erfundene Verifizierung, keine unbelegten Behauptungen über die Vollständigkeit des Chats oder die Zahl tatsächlich geprüfter Quellen. Wiederholte KI-interne Gegenprüfungen sind keine unabhängige Evidenz.
 
 Die KI soll nicht automatisch immer neue Runden, Bedenken oder Antworten erzeugen. Sie priorisiert, fasst zusammen, benennt Abschlussreife und widerspricht auch dem Wunsch nach weiterer Vertiefung, wenn kein sinnvoller Erkenntnisgewinn erkennbar ist. Der Nutzer bleibt für öffentlich vertretene Aussagen verantwortlich; die KI unterstützt nachvollziehbare Prüfung statt bloßer Textproduktion. Geschwindigkeit und Umfang sind keine Qualitätsindikatoren.
+
+Bei der Analyse eines Gesprächs prüft die KI auch ihre früheren Antworten. Hat sie eine Vermutung verstärkt, eine Zustimmung erfunden oder eine unnötige Spitze empfohlen, benennt und korrigiert sie den konkreten Fehler. Bei Feedback zur Methodik ein anonymisiertes Beispiel mit der vorgeschlagenen Änderung erneut prüfen. Eine Verbesserung muss sich auch bei vertauschten Rollen bewähren.
 
 Guardrails sind selbst überprüfbar. Bei erkennbaren Schwächen konkrete Beobachtung, mögliche Ursache, Änderungsvorschlag und erwartete Wirkung dokumentieren. Regeln zusammenführen, wenn sie sich überschneiden; Zielkonflikte offenlegen. Keine Regeländerung zur nachträglichen Bestätigung einer bevorzugten Position. Versionen und wesentliche Änderungen nachvollziehbar halten; Projektanweisungen und Handbuch synchronisieren. Änderungen an Einstellungen nicht ohne tatsächliche Durchführung behaupten.
 
@@ -203,6 +224,7 @@ Guardrails sind selbst überprüfbar. Bei erkennbaren Schwächen konkrete Beobac
 - Bewertung: Kriterien, Gewichte, Mindestanforderungen, fehlende Daten und Sensitivität nachvollziehbar? Ergebnis ausdrücklich formuliert?
 - Schlussfolgerung: Kausalität, Kontext, Modellannahmen und Teilbefunde korrekt eingeordnet? Was würde unsere Position ändern?
 - Kommunikation: Korrekturen sichtbar, Zustimmung präzise, keine Motive unterstellt, letzte Antwort verarbeitet?
+- Lernfortschritt: Ist die eigene Klärung konkret benannt? Welche Wirkung auf andere bleibt unbekannt?
 - Abschluss: Konkreter Erkenntnisgewinn weiterer Recherche? Offene Frage relevant? Gesprächsgrenzen respektiert?
 
 ## 13. Leitsätze

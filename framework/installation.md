@@ -1,4 +1,4 @@
-# Installation und Einrichtung – v4.0
+# Installation und Einrichtung – v4.1
 
 [English version](installation.en.md) · [README](../README.md)
 
@@ -64,3 +64,5 @@ Keine vertraulichen Daten ohne Prüfung der Datenschutz- und Freigabeeinstellung
 - [Gemini Gems](https://support.google.com/gemini/answer/15146780?hl=en)
 
 [Zur Dateiauswahl](README.md) · [Erste Antwort prüfen](../guide/README.md)
+
+**Wechsel von 4.0 auf 4.1 (Entwurf).** Die Dateinamen bleiben gleich. Ersetze beide Dateien der gewählten Sprache. Prüfe die Versionsangaben und frage im neuen Chat nach Abschnitt 10.4. Eine ausbleibende Antwort belegt keinen Meinungswechsel.

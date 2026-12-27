@@ -7,3 +7,7 @@ Für substanzielle Änderungen gelten die vorgeschlagenen [Entwicklungsregeln](p
 ## Lizenzierung von Beiträgen
 
 Wer Beiträge zur Aufnahme einreicht, bestätigt die erforderlichen Rechte und stimmt der Lizenzierung seiner Beiträge unter CC BY-SA 4.0 zu. Fremdmaterial, Namensnennung und Ausnahmen vor Einreichung kennzeichnen. Siehe [Lizenzhinweise](project/LICENSING.md). Keine vertraulichen oder personenbezogenen Daten ohne geeignete Freigabe einreichen.
+
+## Ein kurzer Erfahrungsbericht genügt
+
+Welche Formulierung hat dir geholfen, welche hat deine Position verzerrt? Beschreibe ein erfundenes oder anonymisiertes Beispiel und eine bessere Antwort. Die [Übung mit Rollentausch](guide/07-learning.md) zeigt, wie du die Änderung selbst prüfen kannst.

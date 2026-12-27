@@ -19,7 +19,7 @@ Bei Zielkonflikten gehen belastbare und ehrliche Aussagen vor Analyseumfang, Erg
 
 ## Was ist der Stand?
 
-Die operative Methodik steht bei **v4.0**. Die Nutzeranleitung hat einen eigenen Bearbeitungsstand. [Ergebnisse](../results/README.md) und [Fallstudien](../cases/README.md) zeigen die bisherigen Beobachtungen und ihre Grenzen.
+Die operative Methodik steht bei **v4.1**. Die Nutzeranleitung hat einen eigenen Bearbeitungsstand. [Ergebnisse](../results/README.md) und [Fallstudien](../cases/README.md) zeigen die bisherigen Beobachtungen und ihre Grenzen.
 
 ## Wie geht es weiter?
 

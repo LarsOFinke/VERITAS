@@ -20,4 +20,4 @@ Ich möchte Kritik an einer einzelnen Entscheidung ernst nehmen, ohne jemandem a
 
 Wenn jemand das Gespräch beenden möchte, respektiere ich das. Aus einer ausbleibenden Antwort leite ich weder Zustimmung noch Widerlegung ab.
 
-[Zurück zur Vorstellung](ABOUT.md)
+[Gesprächsübung](../guide/07-learning.md) · [Zurück zur Vorstellung](ABOUT.md)

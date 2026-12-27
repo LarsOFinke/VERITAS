@@ -33,3 +33,5 @@ D-008 and D-009 are drafts awaiting review.
 [D-010 · Literature, worked example and pilot tasks](D-010-pilot.en.md) · Draft
 
 [D-011 · Developer profile, AI use and personal responsibility](D-011-profile.md) · Draft
+
+[D-012 · Learning from a conversation](D-012-learning.en.md) · Draft

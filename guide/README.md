@@ -6,6 +6,8 @@ Diese Seiten sind für dich. Du kannst direkt mit einer vorhandenen Antwort begi
 
 **Einmal komplett durchspielen** · [Hat sich die Vermittlungsquote wirklich verdoppelt?](example.md)
 
+**Im Gespräch lernen** · [Vier oder acht Jahre? Eine Annahme macht den Unterschied](07-learning.md)
+
 ## Wo hakt es gerade?
 
 | Situation | Kapitel |

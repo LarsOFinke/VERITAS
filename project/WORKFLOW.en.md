@@ -1,6 +1,6 @@
 # Research and development workflow – English companion (abridged)
 
-[Full German reference](WORKFLOW.md). Summary, not complete translation. Draft for human approval; v4.0; 2026-12-24.
+[Full German reference](WORKFLOW.md). Summary, not complete translation. Draft for human approval; v4.1; 2026-12-27.
 
 ## 1–2. Scope and principles
 Govern development and investigation, not operational use. Roadmap defines goals, handbook research, evaluation protocol comparison tests. Correct conflicts explicitly. Preserve counterevidence, failures and rejected ideas; mark historical gaps; distinguish observations, interpretations, hypotheses, normative decisions and empirical results. Proportionate effort; human responsibility. Scientific grounding remains to be assessed in M02.

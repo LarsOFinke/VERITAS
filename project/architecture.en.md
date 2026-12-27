@@ -1,6 +1,6 @@
 # Conceptual architecture
 
-Version 4.0. Operational instructions and detailed handbook form the methodology layer. P0–P3 resolve conflicts, not temporal order. Source verification and bias control accompany all steps.
+Version 4.1. Operational instructions and detailed handbook form the methodology layer. P0–P3 resolve conflicts, not temporal order. Source verification and bias control accompany all steps.
 
 ```mermaid
 flowchart TD

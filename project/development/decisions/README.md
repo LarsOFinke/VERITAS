@@ -33,3 +33,5 @@ D-008 und D-009 liegen als Entwürfe zur Prüfung vor.
 [D-010 · Literatur, Praxisübung und Pilotaufgaben](D-010-pilot.md) · Entwurf
 
 [D-011 · Projektprofil, KI-Einsatz und persönliche Verantwortung](D-011-profile.md) · Entwurf
+
+[D-012 · Aus einem Gespräch lernen](D-012-learning.md) · Entwurf

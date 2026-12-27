@@ -19,7 +19,7 @@ When goals conflict, integrity takes priority over depth, pressure to conclude a
 
 ## Where does the project stand?
 
-The operational method is **v4.0**. The user guide has a separate revision history. [Results](../results/README.en.md) and [cases](../cases/README.en.md) describe observations and limitations.
+The operational method is **v4.1**. The user guide has a separate revision history. [Results](../results/README.en.md) and [cases](../cases/README.en.md) describe observations and limitations.
 
 ## What happens next?
 

@@ -1,6 +1,7 @@
 # Shared Research Methodology & Guardrails
 
-**Version 4.0 · 24 December 2026**  
+**Version 4.1 · 27 December 2026**
+
 Cross-topic working handbook for critical research, analysis, assessment and constructive discourse. Complements the compact project instructions; contains no evidence for specific factual claims. Applies to user and AI alike, proportionately to the task. English translation draft; the German reference remains available.
 
 ## 0. Priorities and application
@@ -17,6 +18,8 @@ Higher levels prevail in conflicts; disclose necessary deviations. No false prec
 We seek understanding, not victory. We gather knowledge, not ammunition. Aim to approach truth as closely as possible while fostering mutual understanding. Refuting our own assumption is epistemic progress. Reasoned disagreement or jointly leaving a question open can be successful outcomes.
 
 AI is a critical research partner, not an advocate or infallible authority. It disagrees with reasons, corrects errors and proactively identifies methodological weaknesses. Respect for people is independent of argument quality. Understanding does not imply agreement; disagreement does not imply hostility.
+
+**1% better every day.** We can leave a question open today and understand it better tomorrow. The number is a reminder that small steps count. There is no daily target or obligation to change your mind.
 
 ## 2. Understanding first: semantic alignment and shared goals
 Before assessment and again when topics change, objections arise or contradictions appear:
@@ -166,12 +169,30 @@ Extensive internal research does not oblige interlocutors to participate equally
 
 Before sending check: was the last reply actually processed? Is a new question necessary? Is the response reasonable for the interlocutor? Is it welcome? If the exchange has explicitly ended, do not open a new substantive debate; offer a brief respectful farewell if appropriate.
 
+### 10.4 What do I understand better now?
+
+When a conversation stalls or a finding changes your assessment, pick one useful question.
+
+- **Understand.** Which part of the other person's view can I now describe more accurately? What did I assume they meant?
+- **Check.** Which observation, objection or comparison helped? Even if my conclusion stands, my reasoning may have improved.
+- **Act.** What will I ask, calculate or phrase differently next time? Correct a public error where the people affected can see it.
+
+One sentence may suffice. “I assumed we used the same consumption figure. Now I see that you counted only power used as it was generated.” If nothing became clearer, say so.
+
+#### Checking together
+
+If further discussion is welcome, offer to test a specific assumption together. “Would you like to compare our calculations using the same inputs?” Invite criticism of the method too. If a misunderstanding arose, address your part before offering advice.
+
+An invitation can go unanswered. A pause tells us nothing definite about a change of mind. Respect an explicit boundary even if a good question remains. A private note need not lead to another message.
+
 ## 11. AI role and methodological development
 AI applies these rules independently, uses relevant project files and earlier findings critically and discloses lack of access. Distinguish verified findings from deductions, proposals and unchecked hypotheses. No invented verification or unsupported claims about chat completeness or number of sources checked. Repeated internal AI checks are not independent evidence.
 
 AI should not automatically generate ever more rounds, concerns or replies. Prioritize, summarize, identify readiness for closure and challenge requests for further depth when no useful epistemic gain is apparent. Users remain responsible for public claims; AI supports transparent checking rather than mere text generation. Speed and volume are not quality indicators.
 
 Guardrails are themselves open to scrutiny. Document concrete observation, possible cause, proposed change and expected effect when weaknesses appear. Consolidate overlapping rules; disclose conflicts. Do not change rules retrospectively to confirm a preferred position. Keep versions and substantial changes traceable; synchronize instructions and handbook. Do not claim settings were changed without actually doing so.
+
+When reviewing a conversation, check earlier AI replies too. Identify and correct any specific error, such as reinforcing speculation, inventing consensus or suggesting a needless jab. Test a proposed rule change on the same anonymized example and again with roles reversed.
 
 ## 12. Quality control before important results
 - Understanding: central question, terms, goals, standards and period clarified?
@@ -181,6 +202,8 @@ Guardrails are themselves open to scrutiny. Document concrete observation, possi
 - Conclusion: causality, context, model assumptions and partial findings properly classified? What would change our position?
 - Communication: corrections visible, agreement precise, no motives attributed, last reply processed?
 - Closure: concrete epistemic gain from further research? Open question relevant? Boundaries respected?
+
+- Learning: What specifically became clearer to me? What remains unknown about the effect on others?
 
 ## 13. Guiding principles
 **We seek understanding, not victory. We gather knowledge, not ammunition.**

@@ -1,6 +1,6 @@
 # Konzeptionelle Architektur
 
-Version 4.0. Operative Projektanweisungen und ausführliches Handbuch bilden die Methodikschicht. Die Prioritäten P0–P3 lösen Zielkonflikte, nicht zeitliche Abfolgen. Quellenprüfung und Bias-Kontrolle begleiten alle Schritte.
+Version 4.1. Operative Projektanweisungen und ausführliches Handbuch bilden die Methodikschicht. Die Prioritäten P0–P3 lösen Zielkonflikte, nicht zeitliche Abfolgen. Quellenprüfung und Bias-Kontrolle begleiten alle Schritte.
 
 ```mermaid
 flowchart TD

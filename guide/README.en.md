@@ -6,6 +6,8 @@ These pages are for you. Start with an answer you already have. To configure you
 
 **Worked example** · [Did the placement rate really double?](example.en.md)
 
+**Learning through dialogue** · [Four years or eight? One assumption changes the answer](07-learning.en.md)
+
 ## Where are you stuck?
 
 | Situation | Chapter |

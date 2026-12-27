@@ -1,6 +1,6 @@
 # VERITAS roadmap – English companion (abridged)
 
-[Full German reference](ROADMAP.md). This is an English summary, not a complete translation. 2026-12-24; v4.0; approval pending.
+[Full German reference](ROADMAP.md). This is an English summary, not a complete translation. 2026-12-27; v4.1; approval pending.
 
 Goal: transparent, bias-aware, self-correcting human–AI research and decision-making; independent assessment of effectiveness, limits, effort and transferability. Distinguish philosophical foundations, operational methodology and human–AI collaboration as a research subject. Novelty and superiority remain open questions; retain negative findings.
 
@@ -29,3 +29,7 @@ Not preregistered. Define endpoints, minimum benefit, sample and analysis before
 D-006: license selected; rights review, publication clearance and Git reference remain open. See [decision](development/decisions/D-006-open-science-licensing.en.md). M01 remains open.
 
 2026-12-27 · [M02 started](research/sources.en.md), [M03 specified](evaluation/pilot.en.md). Literature selection and pilot plan await review. Milestones remain open.
+
+## Update 2026-12-27
+
+[D-012](development/decisions/D-012-learning.en.md) · Review of 4.1 under M01 and M03 remains pending. Try TC-012 in both languages and record unnecessary follow-ups. Keep the existing pilot separate.

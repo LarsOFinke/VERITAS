@@ -1,4 +1,4 @@
-# Installation and setup – v4.0
+# Installation and setup – v4.1
 
 [Deutsch](installation.md) · [README](../README.en.md)
 
@@ -64,3 +64,5 @@ Check privacy and sharing settings before uploading confidential information. Fe
 - [Gemini Gems](https://support.google.com/gemini/answer/15146780?hl=en)
 
 [Choose files](README.en.md) · [Review a first answer](../guide/README.en.md)
+
+**Moving from 4.0 to 4.1 (draft).** Filenames are unchanged. Replace both files in the chosen language. Verify both versions and ask about section 10.4 in a fresh chat. Silence does not establish a change of mind.

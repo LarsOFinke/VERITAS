@@ -108,3 +108,5 @@ Qualitätsstandards.
 ---
 
 [← Antwort vor der Übernahme prüfen](05-checklist.md)  ·  [Fallstudien →](../cases/README.md)
+
+[Weiter zur Gesprächsübung →](07-learning.md)

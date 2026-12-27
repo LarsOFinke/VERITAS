@@ -2,7 +2,7 @@
 
 > Erkenntnisse statt Munition gewinnen. Das Ziel im Blick behalten, ohne die Zwischenschritte zu übersehen.
 
-**Stand:** 2026-12-24 · **Referenz:** Framework v4.0 · **Status:** Vorschlag zur Freigabe durch den Projektverantwortlichen
+**Stand:** 2026-12-27 · **Referenz:** Framework v4.1 · **Status:** Vorschlag zur Freigabe durch den Projektverantwortlichen
 
 ## 1. Zielbild und Grenzen
 
@@ -132,3 +132,7 @@ D-005: Arbeitsordner und Sprachpflege konsolidiert; [Audit](REPOSITORY_AUDIT.md)
 D-006: Lizenz gewählt; Rechteprüfung, Veröffentlichungsfreigabe und Git-Referenz bleiben offen. Siehe [Entscheidung](development/decisions/D-006-open-science-licensing.md). M01 bleibt offen.
 
 27.12.2026 · [M02 begonnen](research/sources.md), [M03 konkretisiert](evaluation/pilot.md). Literaturauswahl und Pilotplan liegen zur Prüfung vor. Meilensteine bleiben offen.
+
+## Stand 27.12.2026
+
+[D-012](development/decisions/D-012-learning.md) · M01 und M03 bleiben offen für die Prüfung von 4.1. Zuerst TC-012 in beiden Sprachen erproben und unnötige Rückfragen erfassen. Den bisherigen Pilotstand getrennt halten.
