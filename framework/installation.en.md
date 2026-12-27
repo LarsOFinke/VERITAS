@@ -53,7 +53,7 @@ For research, specify the objective, question, time frame and desired outcome. E
 
 ## 7. Updates and evaluation
 
-When upgrading, replace both methodology files together, remove conflicting older versions from active context and start a fresh chat for the smoke test. For evaluations, record version, commit, provider, model, date, settings, tools, context and deviations. Do not expose reference answers or scoring rubrics to the tested model. See the [evaluation protocol](../evaluation/protocol.md).
+When upgrading, replace both methodology files together, remove conflicting older versions from active context and start a fresh chat for the smoke test. For evaluations, record version, commit, provider, model, date, settings, tools, context and deviations. Do not expose reference answers or scoring rubrics to the tested model. See the [evaluation protocol](../project/evaluation/protocol.md).
 
 Check privacy and sharing settings before uploading confidential information. Features and menu labels may vary by plan, interface and date. Platform steps were checked against the following vendor documentation (2026-12-24), not hands-on tested in every interface.
 
@@ -62,3 +62,5 @@ Check privacy and sharing settings before uploading confidential information. Fe
 - [ChatGPT Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
 - [Claude Projects](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects)
 - [Gemini Gems](https://support.google.com/gemini/answer/15146780?hl=en)
+
+[Choose files](README.en.md) · [Review a first answer](../guide/README.en.md)

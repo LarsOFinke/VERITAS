@@ -1,23 +1,20 @@
-# VERITAS – Framework v4.0
+# Set up VERITAS
 
-[Deutsch](README.md) · [Project overview](../README.en.md)
+[VERITAS](../README.en.md)  /  [Deutsch](README.md)
 
-## Get started in three steps
-1. Open the [installation guide](installation.en.md) for your AI environment.
-2. Copy the complete operational instructions into the instructions field.
-3. Upload the matching handbook as project knowledge and perform the smoke test in the guide.
+Use two files in the same language. German v4.0 is the reference. The English translation is pending review. You need no code for a chat interface.
 
-| File | English (draft) | German (reference) |
+| Step | File | Action |
 |---|---|---|
-| Instructions | [TXT](Project_Instructions_v4.en.txt) | [TXT](Projektanweisungen_v4.txt) |
-| Handbook | [Markdown](Research_Methodology_Guardrails_v4.en.md) | [Markdown](Forschungsmethodik_Guardrails_v4.md) |
-| Setup | [Guide](installation.en.md) | [Anleitung](installation.md) |
-| User review | [Critical review of AI responses](Critical_Review_of_AI_Responses.en.md) | [German guide](Kritischer_Umgang_mit_KI.md) |
+| 1 | [Project instructions · TXT](Project_Instructions_v4.en.txt) | Copy the entire text into project instructions. |
+| 2 | [Handbook · Markdown](Research_Methodology_Guardrails_v4.en.md) | Upload the unchanged file as project knowledge. |
 
-Use a matching language pair. The README, architecture, roadmap and evaluation materials do not need to be uploaded as project knowledge. In particular, keep test reference answers out of the evaluation context.
+On GitHub use **Raw** to access the source text. Upload only this pair. Cases and test answers could prime the model.
 
-This is not executable software; no extra packages are needed for supported chat interfaces. The smoke test is not evidence of effectiveness. The English translation has not been independently reviewed or tested for behavioral equivalence.
+## Is it working?
 
-The user guide adds practical review steps from the human perspective; it supplements but does not replace the methodology.
+Start a fresh chat. Ask the AI to use section 7.1 to explain why missing data cannot be treated as zero. Check the original. This tests setup, not ongoing compliance.
 
-Further information: [Architecture (German)](architecture.md) · [Language status](language-status.md) · [Evaluation](../evaluation/README.md).
+[ChatGPT, Claude and Gemini setup](installation.en.md) · [Check your first answer →](../guide/README.en.md)
+
+[German files](README.md) · [Language status](../project/language-status.md)

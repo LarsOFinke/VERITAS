@@ -1,6 +1,9 @@
 # Changelog
 
 ## Unreleased – documentation draft
+
+- [D-010](project/development/decisions/D-010-pilot.en.md) · Literature, worked example and pilot tasks
+- [D-009](project/development/decisions/D-009-navigation.en.md) · Separate project, setup, guide, cases and findings. All four AI files remain unchanged.
 - D-008 · User guide 1.1 adds quick start, handoffs, corrections and CS-003 through CS-005. Operational v4.0 unchanged.
 - D-007: integrated the user guide “Critically Assessing AI Responses”, added its English translation, navigation links and language-status entry. No change to the operational guardrails.
 - D-006: CC BY-SA 4.0 selected; license, bilingual reuse notices and research data governance added.

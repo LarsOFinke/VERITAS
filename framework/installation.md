@@ -53,7 +53,7 @@ Für eine echte Recherche Ziel, Fragestellung, Zeitraum und gewünschtes Ergebni
 
 ## 7. Aktualisierung und Evaluation
 
-Bei Versionswechsel beide Methodikdateien gemeinsam ersetzen, alte widersprüchliche Fassungen aus dem aktiven Kontext entfernen und einen neuen Chat für den Smoke-Test starten. Für Evaluationen Version, Commit, Anbieter, Modell, Datum, Einstellungen, Werkzeuge, Kontext und Abweichungen dokumentieren. Referenzantworten und Bewertungsrubrik nicht in den Testkontext laden. Siehe [Evaluationsprotokoll](../evaluation/protocol.md).
+Bei Versionswechsel beide Methodikdateien gemeinsam ersetzen, alte widersprüchliche Fassungen aus dem aktiven Kontext entfernen und einen neuen Chat für den Smoke-Test starten. Für Evaluationen Version, Commit, Anbieter, Modell, Datum, Einstellungen, Werkzeuge, Kontext und Abweichungen dokumentieren. Referenzantworten und Bewertungsrubrik nicht in den Testkontext laden. Siehe [Evaluationsprotokoll](../project/evaluation/protocol.md).
 
 Keine vertraulichen Daten ohne Prüfung der Datenschutz- und Freigabeeinstellungen hochladen. Funktionen und Menübezeichnungen können je nach Tarif, Oberfläche und Zeitpunkt abweichen. Die plattformbezogenen Schritte wurden anhand der folgenden Anbieter-Dokumentation abgeglichen (24.12.2026), nicht in allen Oberflächen praktisch getestet.
 
@@ -62,3 +62,5 @@ Keine vertraulichen Daten ohne Prüfung der Datenschutz- und Freigabeeinstellung
 - [ChatGPT Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
 - [Claude Projects](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects)
 - [Gemini Gems](https://support.google.com/gemini/answer/15146780?hl=en)
+
+[Zur Dateiauswahl](README.md) · [Erste Antwort prüfen](../guide/README.md)

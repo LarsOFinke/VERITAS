@@ -1,23 +1,20 @@
-# VERITAS – Framework v4.0
+# VERITAS einrichten
 
-[English](README.en.md) · [Gesamtprojekt](../README.md)
+[VERITAS](../README.md)  /  [English](README.en.md)
 
-## In drei Schritten starten
-1. Die [Installationsanleitung](installation.md) für deine KI-Umgebung öffnen.
-2. Den vollständigen Text der Projektanweisungen in das Anweisungsfeld kopieren.
-3. Das zugehörige Handbuch als Projektwissen hochladen und den Smoke-Test aus der Anleitung durchführen.
+Du brauchst zwei Dateien aus demselben Sprachpaar. Die deutsche Fassung von v4.0 ist die Referenz. Für die Einrichtung in einer Chat-Oberfläche brauchst du keinen Code.
 
-| Datei | Deutsch (Referenz) | Englisch (Entwurf) |
+| Schritt | Datei | Was du damit machst |
 |---|---|---|
-| Anweisungen | [TXT](Projektanweisungen_v4.txt) | [TXT](Project_Instructions_v4.en.txt) |
-| Handbuch | [Markdown](Forschungsmethodik_Guardrails_v4.md) | [Markdown](Research_Methodology_Guardrails_v4.en.md) |
-| Einrichtung | [Anleitung](installation.md) | [Guide](installation.en.md) |
-| Nutzerkontrolle | [Kritischer Umgang mit KI-Antworten](Kritischer_Umgang_mit_KI.md) | [Critical review of AI responses](Critical_Review_of_AI_Responses.en.md) |
+| 1 | [Projektanweisungen · TXT](Projektanweisungen_v4.txt) | Vollständigen Text in die Projektanweisungen kopieren. |
+| 2 | [Methodenhandbuch · Markdown](Forschungsmethodik_Guardrails_v4.md) | Datei unverändert als Projektwissen hochladen. |
 
-Nur ein zusammengehöriges Sprachpaar verwenden. README, Architektur, Roadmap und Evaluationsmaterial müssen nicht als Projektwissen hochgeladen werden. Insbesondere Testreferenzen nicht in den Evaluationskontext laden.
+Öffne in GitHub bei Bedarf die Datei in der Rohansicht über **Raw**. Lade nur dieses Paar hoch. Fallstudien und Testlösungen würden Antworten vorwegnehmen.
 
-Keine ausführbare Software; keine zusätzlichen Pakete für unterstützte Chat-Oberflächen. Der Smoke-Test ist kein Wirksamkeitsnachweis. Die englische Übersetzung ist noch nicht fachlich freigegeben oder auf Verhaltensäquivalenz getestet.
+## Funktioniert es?
 
-Die Nutzeranleitung ergänzt die Guardrails um praktische Prüfschritte aus menschlicher Perspektive; sie ist kein Ersatz für die Methodik.
+Starte einen neuen Chat. Bitte die KI, mit Abschnitt 7.1 des Handbuchs zu erklären, warum fehlende Daten nicht als null gelten. Vergleiche die Antwort mit dem Original. Damit prüfst du den Einstieg, keine dauerhafte Regelbefolgung.
 
-Weitere Informationen: [Architektur](architecture.md) · [Sprachstatus](language-status.md) · [Evaluation](../evaluation/README.md).
+[Einrichtung für ChatGPT, Claude und Gemini](installation.md) · [Erste Antwort prüfen →](../guide/README.md)
+
+[Englisches Dateipaar](README.en.md) · [Sprachstatus](../project/language-status.md)

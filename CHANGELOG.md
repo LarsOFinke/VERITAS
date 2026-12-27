@@ -1,6 +1,9 @@
 # Changelog
 
 ## Unreleased – Dokumentationsentwurf
+
+- [D-010](project/development/decisions/D-010-pilot.md) · Literatur, Praxisübung und Pilotaufgaben
+- [D-009](project/development/decisions/D-009-navigation.md) · Neue Einstiege für Projekt, Einrichtung, Arbeitsanleitung, Fälle und Ergebnisse. Die vier KI-Dateien bleiben unverändert.
 - D-008 · Nutzeranleitung 1.1 mit Schnellstart, Übergabe, Korrekturen und CS-003 bis CS-005. Operative Version 4.0 unverändert.
 - D-007: Nutzeranleitung „Kritischer Umgang mit KI-Antworten“ integriert; englische Übersetzung, Verlinkungen und Sprachstatus ergänzt. Keine Änderung der operativen Guardrails.
 - D-006: CC BY-SA 4.0 gewählt; Lizenz, zweisprachige Nutzungshinweise und Forschungsdaten-Governance ergänzt.
