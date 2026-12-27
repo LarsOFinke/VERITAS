@@ -1,5 +1,7 @@
 # VERITAS
 
+**V**erification, **E**pistemic **R**esearch, **I**nquiry, **T**ransparency **a**nd **S**elf-Correction
+
 [Deutsch](README.md) · [About the project](project/README.en.md) · [Results](results/README.en.md) · [Who develops VERITAS?](project/ABOUT.en.md)
 
 **How do I check an AI answer before relying on it?** VERITAS helps you trace evidence, test assumptions and correct conclusions that go beyond the facts.

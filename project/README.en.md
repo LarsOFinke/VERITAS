@@ -2,11 +2,21 @@
 
 [VERITAS](../README.en.md)  /  [Deutsch](README.md) · [Who develops VERITAS?](ABOUT.en.md)
 
-*Verification, Epistemic Research, Inquiry, Transparency and Self-Correction*
-
 **Research question** — Can a structured approach help people catch errors in AI answers earlier, examine their own assumptions fairly and decide when they have enough evidence?
 
 VERITAS has two parts. The [instructions and handbook](../framework/README.en.md) guide AI research. The [user guide](../guide/README.en.md) helps people independently assess the answer. It works on its own too.
+
+## What does VERITAS stand for?
+
+**V**erification, **E**pistemic **R**esearch, **I**nquiry, **T**ransparency **a**nd **S**elf-Correction
+
+| Part of the name | A question to ask |
+|---|---|
+| **V**erification | Does the original source support the claim? |
+| **E**pistemic **R**esearch | How do we know this, and how certain can we be? |
+| **I**nquiry | What other explanation fits the evidence? |
+| **T**ransparency | Can someone else follow the steps from source to conclusion? |
+| **a**nd **S**elf-Correction | What did I get wrong, and where should I correct it? |
 
 ## How does it work?
 

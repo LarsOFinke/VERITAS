@@ -1,5 +1,7 @@
 # VERITAS
 
+**V**erification, **E**pistemic **R**esearch, **I**nquiry, **T**ransparency **a**nd **S**elf-Correction
+
 [English](README.en.md) · [Über das Projekt](project/README.md) · [Ergebnisse](results/README.md) · [Der Mensch hinter VERITAS](project/ABOUT.md)
 
 **Wie prüfe ich eine KI-Antwort, bevor ich sie übernehme?** VERITAS hilft dir, Belege nachzuschlagen, Annahmen zu testen und eine Schlussfolgerung zu korrigieren, wenn sie zu weit geht.

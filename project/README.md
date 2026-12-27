@@ -2,11 +2,21 @@
 
 [VERITAS](../README.md)  /  [English](README.en.md) · [Der Mensch hinter VERITAS](ABOUT.md)
 
-*Verification, Epistemic Research, Inquiry, Transparency and Self-Correction*
-
 **Die Forschungsfrage** ist, ob Menschen mit einer strukturierten Arbeitsweise Fehler in KI-Antworten früher erkennen, ihre eigenen Annahmen fairer prüfen und besser entscheiden können, wann eine Recherche ausreicht.
 
 VERITAS besteht aus zwei Teilen. Die [Anweisungen und das Handbuch](../framework/README.md) geben der KI Regeln für die Recherche. Die [Arbeitsanleitung](../guide/README.md) hilft dem Menschen, die Antwort unabhängig zu prüfen. Du kannst sie auch allein benutzen.
+
+## Wofür steht VERITAS?
+
+**V**erification, **E**pistemic **R**esearch, **I**nquiry, **T**ransparency **a**nd **S**elf-Correction
+
+| Teil des Namens | Leitfrage für die Praxis |
+|---|---|
+| **V**erification · Überprüfung | Belegt die Originalquelle tatsächlich die Aussage? |
+| **E**pistemic **R**esearch · Erkenntnisgrundlagen | Woher wissen wir das und wie sicher können wir sein? |
+| **I**nquiry · Nachfragen | Welche andere Erklärung passt zu den Befunden? |
+| **T**ransparency · Nachvollziehbarkeit | Kann jemand den Weg von der Quelle bis zum Schluss eigenständig prüfen? |
+| **a**nd **S**elf-Correction · und Selbstkorrektur | Wo habe ich mich geirrt und an welcher Stelle sollte ich das richtigstellen? |
 
 ## Wie funktioniert die Methode?
 

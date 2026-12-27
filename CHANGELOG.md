@@ -2,6 +2,7 @@
 
 ## Unreleased – v4.1 Entwurf
 
+- Langform von VERITAS auf beiden Startseiten wiederhergestellt und in der Projektübersicht mit Leitfragen erklärt.
 - [D-012](project/development/decisions/D-012-learning.md) · Lernschritte, Prüfung eigener Zuschreibungen, Gesprächsübung und separater Entwicklungstest TC-012. Beide KI-Dateien je Sprache ersetzen.
 
 - [D-011](project/development/decisions/D-011-profile.md) · Projektprofil, KI-Einsatz und persönliche Verantwortung

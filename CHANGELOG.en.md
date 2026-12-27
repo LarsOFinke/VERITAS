@@ -2,6 +2,7 @@
 
 ## Unreleased – v4.1 draft
 
+- Restored the full name on both homepages and added practical questions to the project overview.
 - [D-012](project/development/decisions/D-012-learning.en.md) · Learning steps, checking assumptions about others, dialogue exercise and separate development test TC-012. Replace both AI files for your language.
 
 - [D-011](project/development/decisions/D-011-profile.md) · Developer profile, AI use and personal responsibility
