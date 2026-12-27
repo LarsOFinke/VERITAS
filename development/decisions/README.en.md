@@ -18,3 +18,5 @@ All entries D-001 through D-005: drafts dated 2026-12-24; human approval pending
 D-006: license choice approved; implementation review pending.
 
 D-007: user guide integrated; translation review and rights clarification pending.
+
+[D-008](D-008-practice.en.md) · Practice exercises, draft for review.

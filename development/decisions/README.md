@@ -18,3 +18,5 @@ Alle Einträge D-001 bis D-005: Entwürfe vom 2026-12-24; menschliche Freigabe o
 D-006: Lizenzwahl freigegeben; Umsetzungsprüfung offen.
 
 D-007: Nutzeranleitung integriert; Übersetzungsprüfung und Rechteklärung offen.
+
+[D-008](D-008-practice.md) · Praxisübungen, Entwurf zur Prüfung.

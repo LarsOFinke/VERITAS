@@ -18,6 +18,8 @@
 3. Das [Methodenhandbuch](framework/Forschungsmethodik_Guardrails_v4.md) als Projektwissen hochladen.
 4. Einen neuen Chat starten und die [Einrichtung prüfen](framework/installation.md).
 
+**[Nach der Einrichtung · Mit KI arbeiten und Antworten prüfen](framework/Kritischer_Umgang_mit_KI.md)** · [Fallstudien](development/case-studies/README.md)
+
 ## Motivation
 Sprachmodelle können überzeugende, aber unbelegte Aussagen erzeugen. Sycophancy, Bestätigungsfehler und asymmetrische Prüfmaßstäbe erschweren kritische Recherche. Umgekehrt können endlose Einwände belastbare Ergebnisse verhindern. Dieses eigeninitiierte Forschungs- und Entwicklungsprojekt adressiert beide Risiken.
 

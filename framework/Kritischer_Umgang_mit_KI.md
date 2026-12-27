@@ -12,6 +12,23 @@ Projekts VERITAS**
 
 ------------------------------------------------------------------------
 
+## Schnellstart für das nächste Gespräch
+
+Du hast eine Antwort vor dir und wenig Zeit? Markiere den Satz, auf den du eine Entscheidung oder einen öffentlichen Kommentar stützen würdest. Prüfe diesen zuerst.
+
+1. **Vorher festlegen.** Was würde meine Ansicht ändern? Notiere einen möglichen Gegenbefund, bevor du die KI fragst.
+2. **Beleg öffnen.** Suche die konkrete Passage selbst. Prüfe Datum, Bezugsgruppe und Einheit. Zwei Berichte über dieselbe Erhebung zählen als eine Datenbasis.
+3. **Eine Gegenprobe machen.** Ändere bei einer Rechnung nur eine Annahme. Frage bei einer Erklärung, welche andere Ursache dieselbe Beobachtung erwarten ließe.
+4. **Konsequenz ziehen.** Behalte die belegte Aussage, schränke sie ein oder nimm sie zurück. Wenn Details fehlen, benenne, welche Entscheidung trotzdem möglich ist.
+
+**Beispiel für einen Folgeauftrag**
+
+> Ich vermute ___. Prüfe auch die stärkste plausible Alternative. Zeige mir am entscheidenden Satz, welche Quelle ihn wie weit trägt. Sage, was du selbst nachgerechnet hast und wo du dich auf fremde Angaben stützt. Schließe mit dem Ergebnis und der wichtigsten verbleibenden Unsicherheit.
+
+Bei geringem Risiko reichen diese Schritte oft. Bei einer teuren oder schwer umkehrbaren Entscheidung prüfe die maßgebliche Zahl selbst oder lass sie unabhängig prüfen. Auch eine zweite KI kann dieselbe Quelle oder denselben Denkfehler übernehmen.
+
+**Gezielt weiterlesen** · Auftrag verfehlt (§ 3) · KI stimmt auffällig schnell zu (§ 6) · Zahlen prüfen (§ 7) · Recherche beenden (§ 8) · Übungsfälle (§ 13).
+
 ## 1. Zweck und Grundhaltung
 
 Diese Anleitung richtet sich an Menschen, die KI für Recherche, Analyse,
@@ -484,6 +501,33 @@ Abschlusskriterien -- nicht unbegrenzte Aktivität.
 
 ------------------------------------------------------------------------
 
+### Drei Fälle zum Selbstprüfen
+
+Lies jeweils bis zur Aufgabe und formuliere eine eigene Antwort, bevor du weiterliest. Vergleiche, welche Aussage du tatsächlich vertreten kannst.
+
+- [CS-003 · Wie aus sieben Jahren 22 werden](../development/case-studies/CS-003-payback.md)
+- [CS-004 · Was erklärt einen schwierigen Berufseinstieg?](../development/case-studies/CS-004-entry-level.md)
+- [CS-005 · Was zeigen die Bilder einer Demonstration?](../development/case-studies/CS-005-visible-symbols.md)
+
+### Wenn sich die Antwort im Gespräch ändert
+
+Frage nach dem Grund der Änderung. Ein neuer Beleg, eine korrigierte Rechnung und eine neu definierte Frage haben unterschiedliche Folgen. Wenn allein dein Widerspruch die Antwort verändert hat, bleibt die Sachfrage offen.
+
+| Für die Übergabe an einen neuen Chat | Was eintragen? |
+|---|---|
+| Aussage und Stand | Wortlaut, Datum, Modellversion, Bezugsgruppe |
+| Beleg | Fundstelle, tatsächlicher Zugriff, eigene Gegenrechnung |
+| Änderung | Was galt vorher, was wurde korrigiert und weshalb? |
+| Offene Entscheidung | Was fehlt, wer entscheidet, was darf bis dahin geschehen? |
+
+Als Ausgangspunkt zum Kopieren:
+
+> Beibehalten kann ich ___. Meine Aussage ___ korrigiere ich zu ___, weil ___. Offen bleibt ___. Neu prüfen würde ich das bei ___. Bis dahin darfst du ___.
+
+**Im öffentlichen Gespräch** zuerst die berechtigte Kritik beantworten. Die Korrektur gehört dorthin, wo die falsche Aussage stand. Eine ausbleibende Antwort liefert keinen Beleg für Zustimmung. Ist die Gesprächsgrenze erreicht, kannst du die Sache intern weiterprüfen.
+
+**Beim Kürzen** streiche zuerst Hintergrund und Wiederholungen. Behalte die Bezugsgruppe, die zentrale Einschränkung und jede notwendige Korrektur. Vor der Weitergabe private Details, identifizierbare Zitate und unnötige Anhänge entfernen.
+
 ## 14. Verhältnis zu den Projekt-Guardrails
 
 Diese Anleitung ergänzt das Dokument **„Gemeinsame Forschungsmethodik &
@@ -508,6 +552,6 @@ Qualitätsstandards.
 
 ------------------------------------------------------------------------
 
-*Dokumentstatus: Arbeitsfassung 1.0 -- als ergänzende Nutzeranleitung
+*Dokumentstatus: Arbeitsfassung 1.1 -- als ergänzende Nutzeranleitung
 gedacht. Beispiele und Formulierungen können anhand weiterer
 dokumentierter Projektfälle verbessert werden.*

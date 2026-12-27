@@ -20,6 +20,8 @@
 
 English operational files are translation drafts; the German pair remains the reference.
 
+**[After setup · Working with AI and checking answers](framework/Critical_Review_of_AI_Responses.en.md)** · [Case studies](development/case-studies/README.en.md)
+
 ## Motivation
 Language models can produce persuasive but unsupported claims. Sycophancy, confirmation bias and asymmetric scrutiny undermine research; endless objections can also prevent useful conclusions.
 

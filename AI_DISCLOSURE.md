@@ -14,3 +14,5 @@ D-004: KI-gestützte Repository-Reorganisation und Navigation auf menschlichen A
 D-005: KI-gestützte Arbeitsordner-Dokumentation, Übersetzungen/englische Kurzfassungen, Glossar und technischer Audit. Keine unabhängige Äquivalenz- oder Verhaltensprüfung; siehe [Audit](REPOSITORY_AUDIT.md).
 
 D-006: Mensch wählte ausdrücklich CC BY-SA 4.0; KI entwarf zweisprachige Hinweise und Governance. Lizenzierung betrifft nur tatsächlich gehaltene Rechte; kein Urheberrechtsanspruch oder unabhängige Rechtsprüfung für KI-Ausgaben behauptet. Siehe [D-006](development/decisions/D-006-open-science-licensing.md).
+
+D-008 · Codex erstellte die Ergänzungen der Nutzeranleitung 1.1, anonymisierte Lehrfälle und englische Entwürfe auf Basis ausgewählter Projektausschnitte. Menschliche Prüfung ausstehend. [Entscheidung](development/decisions/D-008-practice.md)

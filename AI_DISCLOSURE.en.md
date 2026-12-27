@@ -13,3 +13,5 @@ D-004: AI-assisted reorganization and navigation on human request; no independen
 D-005: AI-assisted workspace documentation, translations/English companions, glossary and technical audit. No independent semantic equivalence or behavioral assessment; see [audit](REPOSITORY_AUDIT.md).
 
 D-006: human explicitly selected CC BY-SA 4.0; AI drafted bilingual notices and governance. Licensing applies only to rights actually held; no copyright or independent legal review is claimed for AI output. See [D-006](development/decisions/D-006-open-science-licensing.en.md).
+
+D-008 · Codex drafted additions to the user guide 1.1, anonymised teaching cases and English translations from selected project excerpts. Human review pending. [Decision](development/decisions/D-008-practice.en.md)

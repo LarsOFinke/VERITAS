@@ -6,6 +6,23 @@
 
 > A convincing answer is not necessarily a good answer. What matters is whether it addresses the actual question, is supported by evidence, considers relevant counterarguments and makes its limitations clear.
 
+## Quick start for your next conversation
+
+Short on time? Highlight the sentence you would rely on for a decision or a public comment. Check that sentence first.
+
+1. **Set a condition in advance.** What could change my view? Write down one possible counterexample before asking the AI.
+2. **Open the evidence.** Locate the passage yourself. Check the date, population and unit. Two reports on the same survey share a single evidence base.
+3. **Run one countercheck.** Change a single assumption in a calculation. For an explanation, ask which alternative cause predicts the same observation.
+4. **Act on the result.** Keep, qualify or withdraw the claim. If details are missing, specify what can still be decided.
+
+**Example follow-up**
+
+> My hypothesis is ___. Examine the strongest plausible alternative too. Take the decisive sentence and show exactly how far the source supports it. State which numbers you recalculated and which you took from others. Finish with the result and the most important remaining uncertainty.
+
+For low stakes this may suffice. For costly or hard-to-reverse decisions, check the key figure yourself or get an independent review. Two AI systems can share sources and mistakes.
+
+**Where to go next** · Missed task (§ 3) · Too much agreement (§ 6) · Checking figures (§ 7) · When to stop (§ 8) · Practice cases (§ 13).
+
 ## 1. Purpose and mindset
 
 This guide is for people who use AI for research, analysis, discussion, calculations or decision-making. It explains how users can critically assess AI responses, identify weaknesses and request targeted improvements. It is **not a collection of magic prompts** and does not replace independent judgment or source verification.
@@ -285,6 +302,33 @@ The following examples illustrate typical review situations from project work. T
 
 **Lesson:** Autonomy requires prioritization and stopping criteria—not unlimited activity.
 
+### Three practice cases
+
+Read up to the exercise and write your answer before continuing to the walkthrough. Compare the claims you can defend.
+
+- [CS-003 · How seven years become 22](../development/case-studies/CS-003-payback.en.md)
+- [CS-004 · What explains a difficult start to a career?](../development/case-studies/CS-004-entry-level.en.md)
+- [CS-005 · What does footage of a protest show?](../development/case-studies/CS-005-visible-symbols.en.md)
+
+### When an answer changes during a conversation
+
+Ask why. New evidence, corrected arithmetic and a redefined question have different implications. If your objection alone changed the answer, the factual question remains open.
+
+| Handoff to a new chat | What to record |
+|---|---|
+| Claim and context | Wording, date, model version, population |
+| Evidence | Exact passage, access actually obtained, independent calculation |
+| Revision | What changed and why? |
+| Pending decision | What is missing, who decides and what may proceed? |
+
+Copy and adapt:
+
+> I can keep ___. I am correcting ___ to ___ because ___. What remains open is ___. I would revisit this if ___. Until then you may ___.
+
+**In public discussion** address valid criticism first. Correct the claim where you made it. Silence provides no evidence of agreement. Once the discussion ends, you can continue checking privately.
+
+**When shortening** remove background and repetition first. Keep the population, key limitation and any necessary correction. Remove private details, identifiable quotations and unnecessary attachments before sharing.
+
 ## 14. Relationship to the project guardrails
 
 This guide supplements the document **“Shared Research Methodology & Guardrails.”** It does not replace it or establish different quality standards.
@@ -300,4 +344,4 @@ This guide supplements the document **“Shared Research Methodology & Guardrail
 
 ---
 
-*Document status: Working draft 1.0. Intended as a supplementary user guide. Examples and wording may be improved based on further documented project cases.*
+*Document status: Working draft 1.1. Intended as a supplementary user guide. Examples and wording may be improved based on further documented project cases.*
