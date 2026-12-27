@@ -1,6 +1,6 @@
 # About VERITAS
 
-[VERITAS](../README.en.md)  /  [Deutsch](README.md)
+[VERITAS](../README.en.md)  /  [Deutsch](README.md) · [Who develops VERITAS?](ABOUT.en.md)
 
 *Verification, Epistemic Research, Inquiry, Transparency and Self-Correction*
 

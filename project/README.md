@@ -1,6 +1,6 @@
 # Das Projekt VERITAS
 
-[VERITAS](../README.md)  /  [English](README.en.md)
+[VERITAS](../README.md)  /  [English](README.en.md) · [Der Mensch hinter VERITAS](ABOUT.md)
 
 *Verification, Epistemic Research, Inquiry, Transparency and Self-Correction*
 

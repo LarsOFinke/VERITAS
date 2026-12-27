@@ -1,5 +1,29 @@
 # KI-Transparenz
 
+Bei VERITAS arbeite ich mit bestehenden Sprachmodellen. Ich kann die KI beispielsweise bitten, meine Lesart einer Aussage infrage zu stellen, Gegenargumente zu suchen, Quellen zu vergleichen oder einen Kommentar verständlicher zu formulieren.
+
+Wie groß ihr Anteil an einem Beitrag ist, hängt von der Aufgabe ab. Wenn jemand danach fragt, möchte ich konkret sagen können, was die KI beigetragen hat und was ich selbst geprüft habe.
+
+## Formulierungen für den Austausch
+
+Die Beispiele beschreiben unterschiedliche Fälle. Ich verwende sie nur, wenn sie zum tatsächlichen Ablauf passen.
+
+**Wenn die KI am Text mitgeschrieben hat**
+
+> Ich habe die Antwort mit KI formuliert. Mir ist wichtig, dass du weißt, mit wem du diskutierst. Ich stehe hinter dem Text und antworte dir selbst auf Rückfragen.
+
+**Wenn die Recherche noch offen ist**
+
+> Die KI hat mich auf eine mögliche Erklärung gebracht. Ich habe die Originalquelle noch nicht geprüft und würde das vorerst als Vermutung behandeln.
+
+**Wenn ich einen konkreten Beleg nachgelesen habe**
+
+> Die KI hat mir geholfen, die Quelle zu finden. Ich habe die betreffende Stelle selbst nachgelesen. Wie ich sie auf unsere Frage übertrage, ist meine Einschätzung.
+
+[Was ich selbst verantworte](RESPONSIBILITY.md) · [Zurück zur Vorstellung](ABOUT.md)
+
+## Dokumentation der bisherigen KI-Mitwirkung
+
 Das Framework entsteht in iterativer Mensch-KI-Kooperation. KI unterstützt Recherche, Strukturierung, Kritik und Textentwürfe; der menschliche Projektverantwortliche prüft und entscheidet über Veröffentlichungen. KI-Ausgaben sind keine unabhängigen Belege. Nicht jede historische Recherchehandlung ist nachvollziehbar archiviert. Dieses Updatepaket wurde KI-gestützt erstellt und ist vor Veröffentlichung zu prüfen. Keine Behauptung vollständiger menschlicher Einzelprüfung.
 
 Dokumentationsentwurf vom 2026-12-24: Roadmap, Arbeitsweise, Vorlagen und Integrationsänderungen wurden auf menschlichen Auftrag KI-gestützt erstellt. Keine unabhängige Validierung oder menschliche Freigabe dieses Pakets behauptet. Künftige Beiträge gemäß [Arbeitsweise](WORKFLOW.md) zeitnah erfassen.
@@ -20,3 +44,5 @@ D-008 · Codex erstellte die Ergänzungen der Nutzeranleitung 1.1, anonymisierte
 Am 27.12.2026 hat die KI auf Wunsch des Projektverantwortlichen die Navigation umgebaut, die Anleitung gegliedert und Fallbeobachtungen zusammengefasst. Menschliche Prüfung ausstehend. [D-009](development/decisions/D-009-navigation.md)
 
 27.12.2026 · D-010 · Auf menschlichen Auftrag hat die KI drei Publikationen auszugsweise geprüft, Unterrichtsbeispiele konstruiert sowie Pilotaufgaben und Bewertungskriterien ausgearbeitet. Die Zahlen der Übungen sind fiktiv. Keine Pilotläufe oder unabhängige Zweitprüfung.
+
+27.12.2026 · D-011 · Codex hat die Profiltexte auf Grundlage der Angaben des Entwicklers entworfen. Die Beispiele sind redaktionell formuliert. Persönliche Freigabe steht aus.

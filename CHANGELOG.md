@@ -2,6 +2,7 @@
 
 ## Unreleased – Dokumentationsentwurf
 
+- [D-011](project/development/decisions/D-011-profile.md) · Projektprofil, KI-Einsatz und persönliche Verantwortung
 - [D-010](project/development/decisions/D-010-pilot.md) · Literatur, Praxisübung und Pilotaufgaben
 - [D-009](project/development/decisions/D-009-navigation.md) · Neue Einstiege für Projekt, Einrichtung, Arbeitsanleitung, Fälle und Ergebnisse. Die vier KI-Dateien bleiben unverändert.
 - D-008 · Nutzeranleitung 1.1 mit Schnellstart, Übergabe, Korrekturen und CS-003 bis CS-005. Operative Version 4.0 unverändert.

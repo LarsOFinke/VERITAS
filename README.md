@@ -1,6 +1,6 @@
 # VERITAS
 
-[English](README.en.md) · [Über das Projekt](project/README.md) · [Ergebnisse](results/README.md)
+[English](README.en.md) · [Über das Projekt](project/README.md) · [Ergebnisse](results/README.md) · [Der Mensch hinter VERITAS](project/ABOUT.md)
 
 **Wie prüfe ich eine KI-Antwort, bevor ich sie übernehme?** VERITAS hilft dir, Belege nachzuschlagen, Annahmen zu testen und eine Schlussfolgerung zu korrigieren, wenn sie zu weit geht.
 
